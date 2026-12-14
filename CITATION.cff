@@ -1,28 +1,31 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the accompanying paper."
 type: software
-title: "Counterexamples to Ivashchenko's conjectures: computer verification"
-abstract: "Computer verification of the counterexamples in the paper 'Counterexamples to the three remaining conjectures on Ivashchenko's I-contractible graphs'."
+title: "Links and deletions in flag complexes: computer verification"
+abstract: "Computer verification of the paper 'Links and deletions in flag complexes: homotopy, homology and persistence': the counterexamples to Ivashchenko's conjectures on I-contractible graphs, an implementation of the edge reduction of flag filtrations by acyclic links with tests, and the scripts and results of the computational experiments."
 authors:
   - family-names: "Frías-Armenta"
     given-names: "Martín-Eduardo"
     orcid: "https://orcid.org/0000-0002-7687-1270"
     affiliation: "Universidad de Sonora"
-version: 1.0.1
-date-released: 2026-11-28
-repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/ivashchenko-counterexamples"
+version: 1.1.0
+date-released: 2026-12-11
+repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/flag-complexes-links-deletions"
 license: BSD-3-Clause
 keywords:
   - contractible transformations
   - I-contractible graph
   - clique complex
+  - flag complex
   - simple homotopy
+  - persistent homology
+  - Vietoris-Rips filtration
+  - edge collapse
 preferred-citation:
-  type: article
-  title: "Counterexamples to the three remaining conjectures on Ivashchenko's I-contractible graphs"
+  type: unpublished
+  title: "Links and deletions in flag complexes: homotopy, homology and persistence"
   authors:
     - family-names: "Frías-Armenta"
       given-names: "Martín-Eduardo"
       orcid: "https://orcid.org/0000-0002-7687-1270"
   year: 2026
-  journal: "submitted"

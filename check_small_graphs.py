@@ -1,4 +1,4 @@
-"""Section 8 (Proposition 8.1): every non-complete graph in I with at most 9 vertices has an
+"""Section 10 (Proposition 10.1): every non-complete graph in I with at most 9 vertices has an
 I-gluable pair of non-adjacent vertices.
 
 Requires networkx (graph atlas and isomorphism test).  Runtime: a few minutes.
@@ -136,5 +136,5 @@ def main():
     return ok
 
 if __name__ == "__main__":
-    print("\n== Proposition 8.1: graphs with at most 9 vertices")
+    print("\n== Proposition 10.1: graphs with at most 9 vertices")
     sys.exit(0 if main() else 1)

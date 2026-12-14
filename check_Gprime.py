@@ -1,10 +1,10 @@
-"""Section 7 (the smaller example G'): G' and G''."""
+"""Section 6.3 (Proposition 6.4, Remark 6.5): the graphs G' and G''."""
 import json, sys
 from common import *
 
 E = json.load(open("data/examples.json")); K = E["K0"]; D = E["G_prime"]
 n0 = K["n"]; V, W = D["v"], D["w"]
-R = Report("Section 7: from G0 to G'")
+R = Report("Proposition 6.4: from G0 to G'")
 G = {u: set(s) | {V, W} for u, s in graph(range(n0), K["edges"]).items()}
 G[V] = set(range(n0)); G[W] = set(range(n0))
 moves = D["moves_from_G0"]; legal = True; c = {}
@@ -30,7 +30,7 @@ bad = [u for u in Kp if acyclic_mod_p(Gp, Gp[u], 2)]
 R("no vertex of G' is I-deletable: N(v) = N(w) = K' is not simply connected and, for u in K', "
   "N(u) has nonzero reduced F_2-homology", not bad)
 
-R2 = Report("Section 7: G'' = G' + 4 edges")
+R2 = Report("Remark 6.5: G'' = G' + 4 edges")
 G2 = {u: set(s) for u, s in Gp.items()}; legal = True
 for a, b in D["extra_edges_G_double_prime"]: legal &= apply_move(G2, ["I4", a, b])
 R2(f"the 4 edges {D['extra_edges_G_double_prime']} are I4-gluable in G'", legal)

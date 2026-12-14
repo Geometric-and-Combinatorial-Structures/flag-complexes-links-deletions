@@ -1,9 +1,9 @@
-"""Section 5 (Theorem 5.1) and the Appendix: the graph G_T."""
+"""Section 6.1 (Proposition 6.1, Remark 6.2): the graph G_T."""
 import json, sys
 from common import *
 
 D = json.load(open("data/examples.json"))["G_T"]
-R = Report("Theorem 5.1 and Appendix: the graph G_T")
+R = Report("Proposition 6.1 and Remark 6.2: the graph G_T")
 n, v = D["n"], D["v"]; adj = graph(range(n), D["edges"])
 R(f"G_T has {n} vertices and {len(D['edges'])} edges", (n, len(D["edges"])) == (33, 108))
 Nv = adj[v]
@@ -11,7 +11,7 @@ R("N(v) is an induced 4-cycle (the loop x)",
   sorted(Nv) == sorted(D["loop_x"]) and len(Nv) == 4 and all(len(adj[u] & Nv) == 2 for u in Nv))
 R(f"f-vector of Delta(G_T) is {f_vector(adj)} = (33, 108, 76)", f_vector(adj) == (33, 108, 76))
 R("Delta(G_T) has trivial reduced integral homology", acyclic_Z(adj))
-# Appendix: replay the 82 moves
+# Remark 6.2: replay the 82 moves
 A = {u: set(s) for u, s in adj.items()}; legal = True; counts = {}
 for m in D["moves"]:
     legal &= apply_move(A, m); counts[m[0]] = counts.get(m[0], 0) + 1

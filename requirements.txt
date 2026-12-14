@@ -1,1 +1,7 @@
-networkx>=2.5   # only for check_small_graphs.py
+networkx>=2.5        # check_small_graphs.py
+gudhi>=3.8           # acyclic_reduction.py, check_persistence_reduction.py, reduction_experiments.py
+numpy>=1.22          # reduction_experiments.py
+scipy>=1.8           # reduction_experiments.py
+scikit-learn>=1.0    # reduction_experiments.py (digits data set)
+# Versions used for the results in results/: Python 3.13, gudhi 3.13.0, numpy 2.5.3, scipy 1.18.1,
+# scikit-learn 1.9.1, networkx 3.7.
