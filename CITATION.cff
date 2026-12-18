@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the accompanying paper."
 type: software
-title: "Links and deletions in flag complexes: computer verification"
-abstract: "Computer verification of the paper 'Links and deletions in flag complexes: homotopy, homology and persistence': the counterexamples to Ivashchenko's conjectures on I-contractible graphs, an implementation of the edge reduction of flag filtrations by acyclic links with tests, and the scripts and results of the computational experiments."
+title: "Links and vertex deletions in contractible flag complexes: computer verification"
+abstract: "Computer verification of the paper 'Links and vertex deletions in contractible flag complexes': the graphs, the sequences of I-contractible transformations and the counterexamples to Ivashchenko's conjectures on I-contractible graphs. The folder edge_reduction, not part of the paper, implements a homological criterion for removing edges from flag filtrations due to S. Pritam."
 authors:
   - family-names: "Frías-Armenta"
     given-names: "Martín-Eduardo"
     orcid: "https://orcid.org/0000-0002-7687-1270"
     affiliation: "Universidad de Sonora"
-version: 1.1.0
-date-released: 2026-12-11
+version: 1.2.0
+date-released: 2026-12-18
 repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/flag-complexes-links-deletions"
 license: BSD-3-Clause
 keywords:
@@ -18,12 +18,10 @@ keywords:
   - clique complex
   - flag complex
   - simple homotopy
-  - persistent homology
-  - Vietoris-Rips filtration
-  - edge collapse
+  - presentation complex
 preferred-citation:
   type: unpublished
-  title: "Links and deletions in flag complexes: homotopy, homology and persistence"
+  title: "Links and vertex deletions in contractible flag complexes"
   authors:
     - family-names: "Frías-Armenta"
       given-names: "Martín-Eduardo"

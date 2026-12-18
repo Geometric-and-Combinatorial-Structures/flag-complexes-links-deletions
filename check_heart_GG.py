@@ -1,5 +1,5 @@
-"""Section 10: the heart graph of [F] (13 vertices) and the graph of Ghosh-Ghosh [GG] (11 vertices)
-satisfy conjecture (C1) of Section 10: each reaches the complete graph by I-contractible edge gluings (I4).
+"""Section 7: the heart graph of [F] (13 vertices) and the graph of Ghosh-Ghosh [GG] (11 vertices)
+satisfy conjecture (C1) of Section 7: each reaches the complete graph by I-contractible edge gluings (I4).
 Edge lists were transcribed from the figures of [F] and [GG]."""
 import sys
 from common import graph, in_I, Report
@@ -14,7 +14,7 @@ GG_SEQ = "2-7 3-4 5-10 1-10 1-9 1-11 1-8 2-5 2-6 2-8 2-10 3-6 3-7 3-8 3-11 4-5 4
 def pairs(s): return [tuple(map(int, e.split('-'))) for e in s.split()]
 
 def check(label, n, edges, seq, v, expected_gluable):
-    R = Report(f"Section 10: {label}")
+    R = Report(f"Section 7: {label}")
     adj = graph(range(1, n + 1), pairs(edges))
     non = [(a, b) for a in adj for b in adj if a < b and b not in adj[a]]
     glu = [(a, b) for a, b in non if in_I(adj, adj[a] & adj[b])]
